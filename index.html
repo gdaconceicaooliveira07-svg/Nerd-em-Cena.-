@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nerd em Cena</title>
+<meta name="claude:search" content="Portal de notícias de cultura pop em português: filmes, séries, Marvel, DC, animes e games. Reúne manchetes de várias fontes por RSS, separa rumores, trailers e anúncios, mostra faixa de notícias urgentes e sempre aponta para a matéria original. Visual escuro em azul, vermelho e preto, parecido com um portal de cinema e quadrinhos.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: faixa preta com marca + listras de claquete, navegação fixa, faixa vermelha de urgentes,
+   destaque grande + 4 manchetes, grade de cards e coluna lateral com rumores, estreias e fontes. */
+:root {
+  --bg: #090a10;
+  --surface: #12141e;
+  --surface-2: #1a1d2b;
+  --line: #292d40;
+  --fg: #f2f4fb;
+  --muted: #a0a7bf;
+  --blue: #2f6bff;
+  --blue-ink: #7ea6ff;
+  --red: #ff2d44;
+  --red-ink: #ff7b8a;
+  --urgent: #c8102e;
+  --dot: rgba(126, 166, 255, .16);
+  --font-display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f3f4f9; --surface: #ffffff; --surface-2: #e9ebf4; --line: #d6d9e8;
+    --fg: #0a0b12; --muted: #525b75; --blue: #1f55e0; --blue-ink: #1f55e0;
+    --red: #d8132c; --red-ink: #c40f27; --dot: rgba(31, 85, 224, .12);
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #f3f4f9; --surface: #ffffff; --surface-2: #e9ebf4; --line: #d6d9e8;
+  --fg: #0a0b12; --muted: #525b75; --blue: #1f55e0; --blue-ink: #1f55e0;
+  --red: #d8132c; --red-ink: #c40f27; --dot: rgba(31, 85, 224, .12);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 15px/1.5 var(--font-body); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--blue-ink); outline-offset: 2px; border-radius: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* Masthead */
+.masthead { background-color: var(--bg); background-image: radial-gradient(var(--dot) 1.2px, transparent 1.4px); background-size: 14px 14px; }
+.masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 18px 16px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand svg { width: 44px; height: 44px; flex: none; }
+.wordmark { font: 800 clamp(32px, 6vw, 48px)/.9 var(--font-display); text-transform: uppercase; letter-spacing: .01em; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.wordmark .em { background: var(--red); color: #fff; padding: .06em .22em .02em; transform: skewX(-8deg); display: inline-block; }
+.tagline { font: 500 11px/1.2 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+.status { text-align: right; font: 500 12px/1.4 var(--font-mono); color: var(--muted); }
+.status b { color: var(--fg); font-weight: 600; }
+.live { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--red); margin-right: 6px; animation: pulse 2s infinite; }
+.live.off { background: var(--muted); animation: none; }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(255,45,68,.6); } 60% { box-shadow: 0 0 0 7px rgba(255,45,68,0); } }
+.clapper { height: 8px; background: repeating-linear-gradient(135deg, var(--red) 0 14px, var(--bg) 14px 28px, var(--blue) 28px 42px, var(--bg) 42px 56px); }
+
+/* Navegação */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; gap: 12px; }
+.nav ul { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; }
+.nav ul::-webkit-scrollbar { display: none; }
+.nav a { display: block; padding: 13px 12px; font: 700 14px/1 var(--font-display); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--muted); border-bottom: 3px solid transparent; white-space: nowrap; font-size: 17px; }
+.nav a:hover { color: var(--fg); }
+.nav a[aria-current="page"] { color: var(--fg); border-bottom-color: var(--red); }
+.search { flex: none; }
+.search input { width: 170px; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 2px; padding: 8px 10px; font: 400 13px var(--font-body); }
+.search input::placeholder { color: var(--muted); }
+
+/* Urgentes */
+.urgent { background: var(--urgent); color: #fff; }
+.urgent .wrap { display: flex; align-items: center; gap: 14px; padding-block: 9px; }
+.urgent .tag { flex: none; background: #000; color: #fff; font: 800 15px/1 var(--font-display); letter-spacing: .12em; padding: 5px 9px 4px; text-transform: uppercase; }
+.urgent ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; overflow-x: auto; white-space: nowrap; min-width: 0; scrollbar-width: none; }
+.urgent li a { text-decoration: none; font-weight: 600; font-size: 14px; }
+.urgent li a:hover { text-decoration: underline; }
+.urgent li small { font: 500 11px var(--font-mono); opacity: .85; margin-left: 8px; }
+.urgent.none { background: var(--surface); color: var(--muted); border-bottom: 1px solid var(--line); }
+.urgent.none .tag { background: var(--surface-2); color: var(--muted); }
+.urgent.none p { margin: 0; font-size: 13px; }
+
+/* Estrutura */
+main.wrap { padding-block: 28px 56px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 36px; align-items: start; }
+.sec-title { display: flex; align-items: baseline; gap: 12px; margin: 0 0 16px; font: 800 28px/1 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.sec-title::before { content: ""; width: 10px; height: 22px; background: var(--red); transform: skewX(-12deg); align-self: center; }
+.sec-title small { font: 500 12px var(--font-mono); color: var(--muted); letter-spacing: 0; text-transform: none; }
+.block + .block { margin-top: 36px; }
+
+/* Cards */
+.badge { display: inline-block; font: 600 10.5px/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; padding: 4px 6px 3px; border: 1px solid currentColor; }
+.badge.rumor { color: var(--red-ink); }
+.badge.trailer { background: var(--blue); border-color: var(--blue); color: #fff; }
+.badge.anuncio { color: var(--blue-ink); }
+.badge.urgente { background: var(--urgent); border-color: var(--urgent); color: #fff; }
+.cat { font: 700 12px/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; }
+.cat.red { color: var(--red-ink); } .cat.blue { color: var(--blue-ink); } .cat.muted { color: var(--muted); }
+.tags { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.thumb { position: relative; aspect-ratio: 16 / 9; background: var(--surface-2); overflow: hidden; display: block; width: 100%; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.ph { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 12px; background: repeating-linear-gradient(135deg, var(--surface-2) 0 12px, var(--surface) 12px 24px); font: 800 clamp(26px, 4vw, 38px)/1 var(--font-display); text-transform: uppercase; color: var(--line); letter-spacing: .02em; }
+.ph.red { box-shadow: inset 0 -5px 0 var(--red); } .ph.blue { box-shadow: inset 0 -5px 0 var(--blue); }
+.card { display: flex; flex-direction: column; gap: 10px; min-width: 0; background: var(--surface); border: 1px solid var(--line); }
+.card .body { padding: 0 14px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; }
+.card h3 { margin: 0; font: 700 19px/1.2 var(--font-display); letter-spacing: .01em; text-wrap: balance; font-size: 21px; }
+.card h3 a { text-decoration: none; } .card h3 a:hover { color: var(--blue-ink); text-decoration: underline; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card.rumor { border-color: color-mix(in srgb, var(--red) 55%, var(--line)); }
+.warn { font: 500 12px/1.4 var(--font-mono); color: var(--red-ink); margin: 0; }
+.meta { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font: 500 12px/1.4 var(--font-mono); color: var(--muted); }
+.meta a { color: var(--blue-ink); text-decoration: none; font-weight: 600; } .meta a:hover { text-decoration: underline; }
+.meta .src { color: var(--fg); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 20px; }
+
+/* Destaque */
+.hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 20px; }
+.card.big h3 { font-size: clamp(28px, 4vw, 40px); line-height: 1.05; font-weight: 800; }
+.card.big p { font-size: 15px; -webkit-line-clamp: 4; }
+.side { display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--surface); min-width: 0; }
+.side article { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; padding: 12px; flex: 1; }
+.side article + article { border-top: 1px solid var(--line); }
+.side .thumb { aspect-ratio: 1; align-self: start; } .side .ph { font-size: 18px; padding: 8px; }
+.side h3 { margin: 6px 0 4px; font: 700 18px/1.15 var(--font-display); text-wrap: balance; } .side h3 a { text-decoration: none; } .side h3 a:hover { text-decoration: underline; }
+.side .meta { border: 0; padding: 0; margin: 0; }
+
+/* Lateral */
+aside { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); padding: 16px; }
+.panel h2 { margin: 0 0 12px; font: 800 22px/1 var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
+.panel h2.r { color: var(--red-ink); } .panel h2.b { color: var(--blue-ink); }
+.mini { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.mini li { padding: 10px 0; border-top: 1px solid var(--line); min-width: 0; }
+.mini li:first-child { border-top: 0; padding-top: 0; }
+.mini a { text-decoration: none; font-weight: 600; font-size: 14px; display: block; overflow-wrap: anywhere; } .mini a:hover { text-decoration: underline; }
+.mini small { display: block; margin-top: 3px; font: 500 11.5px var(--font-mono); color: var(--muted); }
+.srcs li { display: flex; align-items: center; gap: 8px; font-size: 13.5px; }
+.srcs .n { margin-left: auto; font: 500 12px var(--font-mono); color: var(--muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--blue); flex: none; } .dot.bad { background: var(--muted); opacity: .5; }
+.note { font-size: 13px; color: var(--muted); margin: 0; } .note + .note { margin-top: 8px; }
+
+.more { display: block; margin: 28px auto 0; background: transparent; color: var(--fg); border: 2px solid var(--blue); padding: 11px 26px; font: 800 17px var(--font-display); letter-spacing: .1em; text-transform: uppercase; cursor: pointer; }
+.more:hover { background: var(--blue); color: #fff; }
+.empty { border: 1px dashed var(--line); background: var(--surface); padding: 28px; max-width: 640px; }
+.empty h2 { margin: 0 0 8px; font: 800 28px/1.05 var(--font-display); text-transform: uppercase; }
+.empty p { margin: 0 0 10px; color: var(--muted); }
+.empty button { margin-top: 6px; background: var(--blue); color: #fff; border: 0; padding: 10px 16px; font: 700 15px var(--font-display); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.demo { background: var(--surface-2); border-left: 4px solid var(--red); padding: 10px 14px; margin-bottom: 22px; font: 500 12.5px/1.4 var(--font-mono); }
+.demo button { margin-left: 10px; background: none; border: 1px solid var(--muted); color: var(--fg); padding: 3px 8px; font: inherit; cursor: pointer; }
+
+footer { border-top: 1px solid var(--line); background: var(--surface); }
+footer .wrap { padding-block: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; font-size: 13px; color: var(--muted); }
+footer strong { display: block; color: var(--fg); font: 800 18px var(--font-display); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+footer p { margin: 0; }
+
+@media (max-width: 980px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .hero { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .status { text-align: left; }
+  .nav .wrap { flex-wrap: wrap; gap: 0; }
+  .nav ul { flex-basis: 100%; }
+  .search { flex: 1 0 100%; padding-bottom: 10px; }
+  .search input { width: 100%; }
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .urgent .wrap { gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .live { animation: none; } }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+
+</head>
+<body>
+<header>
+  <div class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#" aria-label="Nerd em Cena, página inicial">
+        <svg viewBox="0 0 44 44" aria-hidden="true">
+          <rect x="3" y="16" width="38" height="25" fill="#12141e" stroke="#2f6bff" stroke-width="2.5"/>
+          <path d="M3 16 L41 16 L41 9 L3 9 Z" fill="#090a10" stroke="#2f6bff" stroke-width="2.5"/>
+          <path d="M10 9 L16 16 M20 9 L26 16 M30 9 L36 16" stroke="#ff2d44" stroke-width="4"/>
+          <path d="M19 22 L19 35 L30 28.5 Z" fill="#ff2d44"/>
+        </svg>
+        <div>
+          <div class="wordmark">Nerd <span class="em">em</span> Cena</div>
+          <div class="tagline">Cultura pop · Filmes · Séries · Animes · Games</div>
+        </div>
+      </a>
+      <div class="status" id="status" role="status" aria-live="polite">Carregando notícias…</div>
+    </div>
+  </div>
+  <div class="clapper" aria-hidden="true"></div>
+</header>
+
+<nav class="nav" aria-label="Categorias">
+  <div class="wrap">
+    <ul id="nav"></ul>
+    <form class="search" role="search" id="searchForm"><input id="q" type="search" aria-label="Buscar nas manchetes" placeholder="Buscar nas manchetes" autocomplete="off"></form>
+  </div>
+</nav>
+
+<section class="urgent none" id="urgent" aria-label="Notícias urgentes"></section>
+
+<main class="wrap">
+  <div id="demoBar" class="demo" hidden></div>
+  <div class="layout">
+    <div id="content"></div>
+    <aside id="aside"></aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Nerd em Cena</strong><p>Portal de cultura pop. Reunimos manchetes públicas de outros veículos e sempre levamos você à matéria original. Título, imagem e texto pertencem às respectivas fontes.</p></div>
+    <div><strong>Como classificamos</strong><p>Rumor, trailer, anúncio e urgente são marcados por palavras da manchete, de forma automática. A marcação pode errar. Em caso de dúvida, confira na fonte.</p></div>
+    <div><strong>Atualização</strong><p>As fontes são consultadas por RSS a cada 20 minutos, as matérias ficam guardadas em um banco de dados e esta página recarrega a lista sozinha a cada 5 minutos.</p></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var CATS = { marvel: ["Marvel", "red"], dc: ["DC", "blue"], filmes: ["Filmes", "red"], series: ["Séries", "blue"], animes: ["Animes", "red"], games: ["Games", "blue"], geral: ["Cultura pop", "muted"] };
+  var KINDS = { rumor: "Rumor", trailer: "Trailer", anuncio: "Anúncio" };
+  var NAV = [["", "Início"], ["marvel", "Marvel"], ["dc", "DC"], ["filmes", "Filmes"], ["series", "Séries"], ["animes", "Animes"], ["games", "Games"], ["rumores", "Rumores"], ["trailers", "Trailers"]];
+  var PAGE = 18;
+  var state = { data: null, demo: false, route: "", q: "", shown: PAGE, failed: false };
+
+  function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function safeUrl(u) { try { var x = new URL(u); return (x.protocol === "https:" || x.protocol === "http:") ? x.href : null; } catch (e) { return null; } }
+  function norm(s) { return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+  function ago(iso) {
+    var m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (m < 1) return "agora"; if (m < 60) return "há " + m + " min";
+    var hr = Math.round(m / 60); if (hr < 24) return "há " + hr + " h";
+    var d = Math.round(hr / 24); return "há " + d + (d === 1 ? " dia" : " dias");
+  }
+  function abs(iso) { return new Date(iso).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }); }
+
+  /* ---------- dados ---------- */
+  function demoData() {
+    var now = Date.now(), mk = function (i, cat, kind, urgent, minAgo) {
+      return { id: "demo" + i, title: "Título da matéria de " + CATS[cat][0] + " (exemplo de layout)", summary: "Texto de exemplo para mostrar como o resumo aparece no card. Nenhuma notícia real está sendo exibida neste modo.", link: null, image: null, source: "Fonte de exemplo", source_url: null, published: new Date(now - minAgo * 60000).toISOString(), category: cat, kind: kind, urgent: urgent, sources_count: 1 };
+    };
+    return { generated_at: new Date().toISOString(), sources: [], estreias: [], items: [
+      mk(1, "marvel", "noticia", true, 12), mk(2, "dc", "trailer", false, 45), mk(3, "filmes", "rumor", false, 80), mk(4, "series", "anuncio", false, 130),
+      mk(5, "animes", "noticia", false, 200), mk(6, "games", "rumor", false, 300), mk(7, "geral", "noticia", false, 520), mk(8, "marvel", "anuncio", false, 900),
+      mk(9, "games", "trailer", false, 1300), mk(10, "filmes", "noticia", false, 1700)
+    ] };
+  }
+  function load() {
+    fetch("noticias.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { state.data = d; state.failed = false; render(); })
+      .catch(function () { if (!state.data) state.failed = true; render(); });
+  }
+  function items() {
+    var d = state.demo ? demoData() : state.data;
+    return (d && d.items) ? d.items.slice().sort(function (a, b) { return new Date(b.published) - new Date(a.published); }) : [];
+  }
+  function current() { return state.demo ? demoData() : state.data; }
+
+  function filtered() {
+    var list = items(), r = state.route;
+    if (CATS[r]) list = list.filter(function (i) { return i.category === r; });
+    else if (r === "rumores") list = list.filter(function (i) { return i.kind === "rumor"; });
+    else if (r === "trailers") list = list.filter(function (i) { return i.kind === "trailer"; });
+    if (state.q) { var q = norm(state.q); list = list.filter(function (i) { return norm(i.title + " " + i.summary + " " + i.source).indexOf(q) !== -1; }); }
+    return list;
+  }
+
+  /* ---------- peças ---------- */
+  function placeholder(it) { var c = CATS[it.category] || CATS.geral; var p = h("div", "ph " + c[1], c[0]); return p; }
+  function thumb(it, link) {
+    var box = h("div", "thumb"), src = safeUrl(it.image);
+    function ph() { box.replaceChildren(placeholder(it)); }
+    if (src) { var img = h("img"); img.loading = "lazy"; img.referrerPolicy = "no-referrer"; img.alt = ""; img.addEventListener("error", ph); img.src = src; box.append(img); } else ph();
+    if (!link) return box;
+    var a = h("a"); a.href = link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.tabIndex = -1; a.setAttribute("aria-hidden", "true"); a.style.display = "block"; a.append(box); return a;
+  }
+  function titleEl(tag, it, link) {
+    var t = h(tag); if (link) { var a = h("a", null, it.title); a.href = link; a.target = "_blank"; a.rel = "noopener noreferrer"; t.append(a); } else t.textContent = it.title; return t;
+  }
+  function tags(it) {
+    var c = CATS[it.category] || CATS.geral, row = h("div", "tags");
+    row.append(h("span", "cat " + c[1], c[0]));
+    if (it.urgent) row.append(h("span", "badge urgente", "Urgente"));
+    if (KINDS[it.kind]) row.append(h("span", "badge " + it.kind, KINDS[it.kind]));
+    return row;
+  }
+  function meta(it, link) {
+    var m = h("div", "meta"), left = h("span"), s = h("span", "src", it.source), when = h("time", null, " · " + ago(it.published));
+    when.dateTime = it.published; when.title = abs(it.published); left.append(s, when); m.append(left);
+    if (link) { var a = h("a", null, "Ler na fonte ↗"); a.href = link; a.target = "_blank"; a.rel = "noopener noreferrer"; m.append(a); }
+    return m;
+  }
+  function card(it, big) {
+    var link = safeUrl(it.link), c = h("article", "card" + (big ? " big" : "") + (it.kind === "rumor" ? " rumor" : ""));
+    c.append(thumb(it, link));
+    var b = h("div", "body"); b.append(tags(it), titleEl("h3", it, link));
+    if (it.summary) b.append(h("p", null, it.summary));
+    if (it.kind === "rumor") b.append(h("p", "warn", "Rumor: não confirmado oficialmente. Veja a fonte original."));
+    b.append(meta(it, link)); c.append(b); return c;
+  }
+  function sideItem(it) {
+    var link = safeUrl(it.link), a = h("article");
+    a.append(thumb(it, link));
+    var d = h("div"); d.append(tags(it), titleEl("h3", it, link), meta(it, null)); a.append(d); return a;
+  }
+  function panel(title, cls) { var p = h("section", "panel"); p.append(h("h2", cls, title)); return p; }
+
+  /* ---------- seções ---------- */
+  function renderNav() {
+    var ul = document.getElementById("nav"); ul.replaceChildren();
+    NAV.forEach(function (n) {
+      var li = h("li"), a = h("a", null, n[1]); a.href = "#" + n[0];
+      if (n[0] === state.route) a.setAttribute("aria-current", "page"); li.append(a); ul.append(li);
+    });
+  }
+  function renderStatus() {
+    var s = document.getElementById("status"), d = current(); s.replaceChildren();
+    if (state.failed) { s.append(h("span", "live off"), "Não foi possível carregar noticias.json"); return; }
+    if (!d || !d.generated_at) { s.append(h("span", "live off"), "Aguardando a primeira coleta"); return; }
+    var ok = (d.sources || []).filter(function (x) { return x.ok; }).length, tot = (d.sources || []).length;
+    s.append(h("span", "live"), "Atualizado ", h("b", null, ago(d.generated_at)), document.createElement("br"), (d.items || []).length + " matérias" + (tot ? " · " + ok + " de " + tot + " fontes no ar" : ""));
+  }
+  function renderUrgent() {
+    var box = document.getElementById("urgent"), list = items().filter(function (i) { return i.urgent; }).slice(0, 8);
+    box.replaceChildren();
+    var wrap = h("div", "wrap");
+    if (!list.length) { box.className = "urgent none"; wrap.append(h("span", "tag", "Urgente"), h("p", null, "Nenhuma notícia urgente agora. Rumores nunca entram nesta faixa.")); box.append(wrap); return; }
+    box.className = "urgent"; var ul = h("ul");
+    list.forEach(function (it) {
+      var li = h("li"), l = safeUrl(it.link), t = h(l ? "a" : "span", null, it.title);
+      if (l) { t.href = l; t.target = "_blank"; t.rel = "noopener noreferrer"; }
+      li.append(t, h("small", null, it.source + " · " + ago(it.published))); ul.append(li);
+    });
+    wrap.append(h("span", "tag", "Urgente"), ul); box.append(wrap);
+  }
+  function emptyState() {
+    var e = h("div", "empty");
+    if (state.failed) {
+      e.append(h("h2", null, "Lista indisponível"), h("p", null, "A página não conseguiu ler o arquivo noticias.json. Abra o site por um servidor (hospedagem ou servidor local), não direto do arquivo."));
+    } else if (!state.data || !(state.data.items || []).length) {
+      e.append(h("h2", null, "Nenhuma matéria coletada ainda"), h("p", null, "O coletor de RSS ainda não rodou neste site. Na primeira execução, as manchetes aparecem aqui com imagem, fonte e data."), h("p", null, "Nada é inventado: só entram matérias reais, com link para o veículo original."));
+    } else { e.append(h("h2", null, "Nada por aqui"), h("p", null, "Nenhuma matéria encontrada nesta seção" + (state.q ? " para essa busca." : "."))); return e; }
+    var b = h("button", null, "Ver layout de exemplo"); b.type = "button"; b.addEventListener("click", function () { state.demo = true; render(); }); e.append(b); return e;
+  }
+  function rumorBlock(rums, full) {
+    var blk = h("div", "block"), t = h("h2", "sec-title", "Rumores e vazamentos"); t.append(h("small", null, rums.length + " itens"));
+    blk.append(t, h("p", "note", "Informações não confirmadas oficialmente. Cada card mostra o veículo que publicou e leva à matéria original."));
+    var g = h("div", "grid"); g.style.marginTop = "16px";
+    rums.slice(0, full ? state.shown : 6).forEach(function (i) { g.append(card(i)); }); blk.append(g);
+    if (full && rums.length > state.shown) { var m = h("button", "more", "Carregar mais"); m.type = "button"; m.addEventListener("click", function () { state.shown += PAGE; renderContent(); }); blk.append(m); }
+    else if (!full && rums.length > 6) { var l = h("a", "more", "Ver todos os rumores"); l.href = "#rumores"; l.style.textAlign = "center"; l.style.textDecoration = "none"; blk.append(l); }
+    return blk;
+  }
+  function renderContent() {
+    var box = document.getElementById("content"); box.replaceChildren();
+    var list = filtered(), onlyRumors = state.route === "rumores";
+    var news = onlyRumors ? [] : list.filter(function (i) { return i.kind !== "rumor"; });
+    var rums = state.route === "trailers" ? [] : list.filter(function (i) { return i.kind === "rumor"; });
+    if (!news.length && !rums.length) { box.append(emptyState()); return; }
+    var home = state.route === "" && !state.q, rest = news;
+    if (home && news.length) {
+      var hi = news.findIndex(function (i) { return i.image; }); if (hi < 0) hi = 0;
+      var feat = news[hi], others = news.filter(function (_, k) { return k !== hi; }), side = others.slice(0, 4);
+      rest = others.slice(4);
+      var blk = h("div", "block"), hero = h("div", "hero"), sd = h("div", "side");
+      hero.append(card(feat, true)); side.forEach(function (s) { sd.append(sideItem(s)); }); hero.append(sd); blk.append(hero); box.append(blk);
+    }
+    if (news.length) {
+      var name = home ? "Últimas notícias" : state.q ? "Busca" : (CATS[state.route] ? CATS[state.route][0] : "Trailers");
+      var blk2 = h("div", "block"), t = h("h2", "sec-title", name); t.append(h("small", null, news.length + " matérias")); blk2.append(t);
+      var g = h("div", "grid"); rest.slice(0, state.shown).forEach(function (i) { g.append(card(i)); });
+      if (rest.length) {
+        blk2.append(g);
+        if (rest.length > state.shown) { var m = h("button", "more", "Carregar mais"); m.type = "button"; m.addEventListener("click", function () { state.shown += PAGE; renderContent(); }); blk2.append(m); }
+        box.append(blk2);
+      }
+    }
+    if (rums.length) box.append(rumorBlock(rums, onlyRumors));
+  }
+  function renderAside() {
+    var a = document.getElementById("aside"), d = current(); a.replaceChildren();
+    var rum = items().filter(function (i) { return i.kind === "rumor"; }).slice(0, 5);
+    var p1 = panel("Rumores recentes", "r");
+    if (rum.length) { var ul = h("ul", "mini"); rum.forEach(function (it) { var li = h("li"), l = safeUrl(it.link), t = h(l ? "a" : "span", null, it.title); if (l) { t.href = l; t.target = "_blank"; t.rel = "noopener noreferrer"; } li.append(t, h("small", null, "Rumor · " + it.source + " · " + ago(it.published))); ul.append(li); }); p1.append(ul); }
+    else p1.append(h("p", "note", "Sem rumores nas últimas coletas."));
+    p1.append(h("p", "note", "Rumores são identificados pela manchete e nunca são tratados como fato."));
+    a.append(p1);
+    if (d && d.estreias && d.estreias.length) {
+      var p2 = panel("Próximas estreias", "b"), u2 = h("ul", "mini");
+      d.estreias.slice(0, 6).forEach(function (m) { var li = h("li"), l = safeUrl(m.link), t = h(l ? "a" : "span", null, m.title); if (l) { t.href = l; t.target = "_blank"; t.rel = "noopener noreferrer"; } var dt = new Date(m.date + "T12:00:00"); li.append(t, h("small", null, dt.toLocaleDateString("pt-BR", { day: "2-digit", month: "short" }) + " · dados do TMDB")); u2.append(li); });
+      p2.append(u2); a.append(p2);
+    }
+    var p3 = panel("Fontes", "b"), srcs = (d && d.sources) || [];
+    if (srcs.length) {
+      var u3 = h("ul", "mini srcs"); srcs.forEach(function (s) { var li = h("li"), l = safeUrl(s.site), n = h(l ? "a" : "span", null, s.name); if (l) { n.href = l; n.target = "_blank"; n.rel = "noopener noreferrer"; } li.append(h("span", "dot" + (s.ok ? "" : " bad")), n, h("span", "n", s.ok ? String(s.count) : "sem resposta")); u3.append(li); });
+      p3.append(u3);
+    } else p3.append(h("p", "note", "As fontes aparecem aqui depois da primeira coleta."));
+    p3.append(h("p", "note", "Todo título leva ao veículo original. Os créditos são sempre mantidos."));
+    a.append(p3);
+  }
+  function renderDemoBar() {
+    var b = document.getElementById("demoBar"); b.hidden = !state.demo; b.replaceChildren();
+    if (!state.demo) return;
+    var x = h("button", null, "Sair do exemplo"); x.type = "button"; x.addEventListener("click", function () { state.demo = false; render(); });
+    b.append("MODO EXEMPLO: conteúdo fictício só para visualizar o layout. Nenhuma notícia real.", x);
+  }
+  function render() { renderNav(); renderStatus(); renderUrgent(); renderDemoBar(); renderContent(); renderAside(); }
+
+  /* ---------- eventos ---------- */
+  function route() {
+    var r = location.hash.slice(1), ok = NAV.some(function (n) { return n[0] === r; });
+    state.route = ok ? r : ""; state.shown = PAGE; render();
+  }
+  window.addEventListener("hashchange", route);
+  document.getElementById("searchForm").addEventListener("submit", function (e) { e.preventDefault(); });
+  document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value.trim(); state.shown = PAGE; renderContent(); });
+  setInterval(load, 5 * 60 * 1000);
+  setInterval(render, 60 * 1000);
+  route(); load();
+})();
+</script>
+</body>
+</html>
