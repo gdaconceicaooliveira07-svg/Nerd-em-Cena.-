@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:14:46.261406+00:00",
+ "generated_at": "2026-12-19T07:59:05.537934+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -47,8 +47,8 @@
    "name": "TecMundo",
    "site": "https://www.tecmundo.com.br",
    "ok": true,
-   "count": 0,
-   "feed": "https://rss.tecmundo.com.br/feed"
+   "count": 9,
+   "feed": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/tecmundo/?body=%7B%22layout%22:%22google-news%22%7D"
   },
   {
    "name": "Variety",
@@ -144,6 +144,38 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "7c9cdf6dc749",
+   "title": "PlayStation Plus Gamers Can Claim A Free 140-Hour 10/10 JRPG Now",
+   "summary": "PlayStation Plus Extra and Premium subscribers can dive into one of the very best JRPGs of the last decade, with up to 140 hours of content.",
+   "link": "https://screenrant.com/playstation-plus-persona-5-royal-140-hour-rpg/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/persona-5-royal-cinematic-cutscene.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-19T07:30:18+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-19T07:59:05.537934+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "e4a919174ff3",
+   "title": "Netflix’s 25-Episode Fantasy Epic Based On A Bestselling Trilogy Delivers Peak Worldbuilding",
+   "summary": "Netflix’s A Discovery of Witches adapts Deborah Harkness’s bestselling All Souls trilogy into a 25-episode fantasy epic rich in history and magic.",
+   "link": "https://screenrant.com/a-discovery-of-witches-netflix-fantasy-epic-bestselling-trilogy-worldbuilding/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/teresa-palmer-in-a-discovery-of-witches.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-19T07:15:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-19T07:59:05.537934+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "36b143bf368c",
    "title": "Jujutsu Kaisen Season 4 Officially Confirms October 2027 Release With First Trailer",
@@ -476,9 +508,9 @@
    "category": "games",
    "kind": "anuncio",
    "first_seen": "2026-12-19T04:56:38.838516+00:00",
-   "urgent": true,
-   "urgent_reason": "coberta por 3 fontes",
-   "sources_count": 3
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 2
   },
   {
    "id": "6bfd2b964318",
@@ -1373,8 +1405,8 @@
    "kind": "anuncio",
    "first_seen": "2026-12-19T03:17:55.477045+00:00",
    "urgent": true,
-   "urgent_reason": "coberta por 4 fontes",
-   "sources_count": 4
+   "urgent_reason": "coberta por 3 fontes",
+   "sources_count": 3
   },
   {
    "id": "64c3a9efa740",
@@ -1660,9 +1692,9 @@
    "category": "games",
    "kind": "noticia",
    "first_seen": "2026-12-19T02:37:28.535516+00:00",
-   "urgent": true,
-   "urgent_reason": "coberta por 3 fontes",
-   "sources_count": 3
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
   },
   {
    "id": "cf9b3d49a2c0",
@@ -4907,38 +4939,6 @@
    "published": "2026-12-18T19:56:53+00:00",
    "category": "animes",
    "kind": "trailer",
-   "first_seen": "2026-12-18T20:33:35.368594+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "8533afb878d2",
-   "title": "HBO’s ‘Harry Potter’ Series Is Changing the Franchise’s Winning Formula 1 Week Before Release",
-   "summary": "HBO’s Harry Potter series is just 1 week away, and HBO has revealed some new footage teasing never-before-seen moments from the films.",
-   "link": "https://collider.com/hbo-harry-potter-and-the-philosophers-stone-featurette-footage/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-1.jpg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-18T19:54:20+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-18T20:33:35.368594+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "d62438ffb9fa",
-   "title": "Vampire Survivors Developer’s New PC Game Is 100% Free on Steam",
-   "summary": "Poncle, the studio best known for Vampire Survivors, has released a new game called Vampire Party via Steam. And until December 20, it’s free for all Steam users. After this period, it will be locked behind a purchase…",
-   "link": "https://comicbook.com/gaming/news/steam-new-free-pc-game-vampire-survivors/",
-   "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/05/s-t-e-a-m_63da5a.png?w=1056",
-   "source": "ComicBook.com",
-   "source_url": "https://comicbook.com",
-   "published": "2026-12-18T19:51:02+00:00",
-   "category": "games",
-   "kind": "noticia",
    "first_seen": "2026-12-18T20:33:35.368594+00:00",
    "urgent": false,
    "urgent_reason": null,
