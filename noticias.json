@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:33:31.617240+00:00",
+ "generated_at": "2026-12-21T09:36:15.294405+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -47,8 +47,8 @@
    "name": "TecMundo",
    "site": "https://www.tecmundo.com.br",
    "ok": true,
-   "count": 0,
-   "feed": "https://rss.tecmundo.com.br/feed"
+   "count": 20,
+   "feed": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/tecmundo/?body=%7B%22layout%22:%22google-news%22%7D"
   },
   {
    "name": "Variety",
@@ -145,6 +145,118 @@
  "estreias": [],
  "items": [
   {
+   "id": "4c92f2b79b40",
+   "title": "Top Comic Book Artists #20-16",
+   "summary": "We continue to count down your pick for the greatest comic book artists of all-time with #20-16!",
+   "link": "https://www.cbr.com/top-comic-book-artists-20-16-2026/",
+   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/wolverine-by-frank-miller.jpg",
+   "source": "CBR",
+   "source_url": "https://www.cbr.com",
+   "published": "2026-12-21T09:34:47+00:00",
+   "category": "geral",
+   "kind": "noticia",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "c0ff214462c2",
+   "title": "‘The Gilded Age’ Star Confirms How Ada’s Heartbreaking Sacrifice Will Change Season 5",
+   "summary": "Cynthia Nixon and Audra McDonald discuss The Gilded Age Season 4, Ada's romance with Dr. Harris, and Dorothy's relationship with Peggy.",
+   "link": "https://collider.com/the-gilded-age-season-4-finale-agnes-dorothy-cynthia-nixon-audra-mcdonald/",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-gilded-age-season-4-cynthia-nixon-01.jpg",
+   "source": "Collider",
+   "source_url": "https://collider.com",
+   "published": "2026-12-21T09:30:12+00:00",
+   "category": "series",
+   "kind": "anuncio",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "d1b7aa6db7e4",
+   "title": "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
+   "summary": "The new Professor McGonagall has voiced her backing for the transgender community amid continued controversy over J.K. Rowling’s views on gender diversity. In an interview with The Guardian newspaper, Janet McTeer said…",
+   "link": "https://deadline.com/2026/12/harry-potter-janet-mcteer-deeply-supportive-trans-community-1237255512/",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/janet-mcteer_0_4fa9c5-e1797844106880.jpg",
+   "source": "Deadline",
+   "source_url": "https://deadline.com",
+   "published": "2026-12-21T09:28:04+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "f609e719e1f1",
+   "title": "5 Marvel Questions We’re Asking After Avengers: Doomsday, Like What Doctor Doom Has to Do With Tony Stark",
+   "summary": "Image Courtesy of Marvel Avengers: Doomsday was a giant spectacle movie that set up the Marvel Cinematic Universe for God Emperor Doom and Avengers: Secret Wars. When the movie ended, there was a sense of excitement…",
+   "link": "https://comicbook.com/movies/list/5-marvel-questions-were-asking-after-avengers-doomsday-like-what-doctor-doom-has-to-do-with-tony-stark/",
+   "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Chris-Evans-as-Steve-Rogers-in-Avengers-Doomsday-trailer.jpg?w=1056",
+   "source": "ComicBook.com",
+   "source_url": "https://comicbook.com",
+   "published": "2026-12-21T09:12:00+00:00",
+   "category": "marvel",
+   "kind": "noticia",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "72c1d171d28a",
+   "title": "Os japoneses coletaram mais de 6 milhões de celulares e toneladas de lixo eletrônico para fazer as medalhas dos Jogos Olímpicos",
+   "summary": "Preparação para as Olimpíadas também pode ser ecologicamente correta Milhões de peças de equipamento foram recicladas, recuperando os metais necessários para produzir medalhas para os atletas.",
+   "link": "https://br.ign.com/tech/158648/os-japoneses-coletaram-mais-de-6-milhoes-de-celulares-e-toneladas-de-lixo-eletronico-para-fazer-as-m",
+   "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_5m62.jpg",
+   "source": "IGN Brasil",
+   "source_url": "https://br.ign.com",
+   "published": "2026-12-21T09:00:27+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "7424fc488260",
+   "title": "10 Funniest 'Calvin and Hobbes' Comics About Snowball Fights",
+   "summary": "Every winter the Calvin and Hobbes comic strips featured Cavin getting into snowball fights. Here are the 10 funniest.",
+   "link": "https://www.polygon.com/10-funniest-calvin-and-hobbes-snowball-fights/",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-18-at-4-04-12-pm.jpg",
+   "source": "Polygon",
+   "source_url": "https://www.polygon.com",
+   "published": "2026-12-21T09:00:16+00:00",
+   "category": "geral",
+   "kind": "noticia",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "95ae13806314",
+   "title": "‘The Institute’s Ben Barnes Reveals the One Season 2 Finale Line He Actually Wrote Himself",
+   "summary": "Ben Barnes and Joe Freeman discuss The Institute Season 2, Tim and Luke's journey, unraveling the threat, and being left with questions.",
+   "link": "https://collider.com/the-institute-season-2-finale-ben-barnes-joe-freeman/",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/inst_s2_ut_207_260501_reachr_05007_r.jpg",
+   "source": "Collider",
+   "source_url": "https://collider.com",
+   "published": "2026-12-21T09:00:12+00:00",
+   "category": "series",
+   "kind": "anuncio",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
    "id": "f872386f62db",
    "title": "Why Does Doom’s Costume Change? Marvel Villain’s Upgrade in the MCU Is Part of the Story",
    "summary": "Image Courtesy of Marvel Warning: Contains SPOILERS for Avengers: Doomsday! Doctor Doom has two very different costumes in Avengers: Doomsday, and since they were both seen in the trailers, many viewers ahead of the…",
@@ -156,6 +268,22 @@
    "category": "marvel",
    "kind": "noticia",
    "first_seen": "2026-12-21T08:33:31.617240+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "308f7cf03cd6",
+   "title": "O que o ECA Digital ainda não entregou na moderação de conteúdo",
+   "summary": "No filme 2001: Uma Odisseia no Espaço , de Stanley Kubrick, o computador HAL 9000 nega um pedido do astronauta com uma polidez impecável e com uma explicação que nada explica. O pior da cena não é a recusa, e sim a…",
+   "link": "https://www.estadao.com.br/tecmundo/paulo-rena/o-que-o-eca-digital-ainda-nao-entregou-na-moderacao-de-conteudo/",
+   "image": "https://www.estadao.com.br/resizer/v2/COJ2LF5TLZAHROTZLVRXDGSO3I.jpeg?auth=2bddd6a85ce7463ca095f25b358cc8f18dc3fd7b0279e8b39907ee8693fc2936&smart=true&width=1600&height=900",
+   "source": "TecMundo",
+   "source_url": "https://www.tecmundo.com.br",
+   "published": "2026-12-21T08:30:00+00:00",
+   "category": "filmes",
+   "kind": "noticia",
+   "first_seen": "2026-12-21T09:36:15.294405+00:00",
    "urgent": false,
    "urgent_reason": null,
    "sources_count": 1
@@ -290,7 +418,7 @@
   },
   {
    "id": "6a85f0c056ff",
-   "title": "New Lord Of The Rings Game Will Adapt The Entirety Of Return Of The King “Chapter By Chapter”",
+   "title": "New Lord Of The Rings Card Game Will Adapt All Of Return Of The King Chapter By Chapter",
    "summary": "The Lord of the Rings: The Return of the King Trick-Taking Game is the final effort in the series, and it's a very in-depth adaptation.",
    "link": "https://screenrant.com/lord-of-the-rings-new-game-adaptation-return-of-the-king/",
    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/frodo-rotk-v1.jpg",
@@ -526,7 +654,7 @@
    "first_seen": "2026-12-21T07:07:47.024238+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 3
+   "sources_count": 1
   },
   {
    "id": "b08ee268e7be",
@@ -1198,7 +1326,7 @@
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 5
+   "sources_count": 1
   },
   {
    "id": "e07d5651722c",
@@ -1244,9 +1372,9 @@
    "category": "filmes",
    "kind": "noticia",
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
-   "urgent": true,
-   "urgent_reason": "coberta por 4 fontes",
-   "sources_count": 4
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
   },
   {
    "id": "8221becf97d5",
@@ -1262,7 +1390,7 @@
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 5
+   "sources_count": 1
   },
   {
    "id": "537e8abe9dfb",
@@ -1294,7 +1422,7 @@
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 6
+   "sources_count": 1
   },
   {
    "id": "c1991eccc6c0",
@@ -1534,7 +1662,7 @@
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "e5616bc42ce3",
@@ -1582,7 +1710,7 @@
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 3
+   "sources_count": 1
   },
   {
    "id": "11ce96cc63d3",
@@ -1614,7 +1742,7 @@
    "first_seen": "2026-12-21T03:28:30.552650+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 6
+   "sources_count": 1
   },
   {
    "id": "6c0a5884025e",
@@ -4268,8 +4396,8 @@
    "category": "filmes",
    "kind": "noticia",
    "first_seen": "2026-12-20T21:14:14.122209+00:00",
-   "urgent": true,
-   "urgent_reason": "manchete com termo de última hora",
+   "urgent": false,
+   "urgent_reason": null,
    "sources_count": 1
   },
   {
@@ -4810,134 +4938,6 @@
    "source_url": "https://comicbook.com",
    "published": "2026-12-20T19:31:10+00:00",
    "category": "animes",
-   "kind": "noticia",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "6db03e51da86",
-   "title": "'Peaky Blinders Meets Poirot' Series With 8 Episodes Is Hands Down Guy Ritchie's Best Show",
-   "summary": "With hits like MobLand and The Gentleman, director Guy Ritchie is making a name for himself on the small screen, but Young Sherlock is his best show.",
-   "link": "https://screenrant.com/young-sherlock-guy-ritchie-best-series/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/joseph-fiennes-in-young-sherlock-season-1.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-20T19:30:17+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "af58facacff8",
-   "title": "Atomic Heart: The Cube Takes The Extraction Shooter And Flips It On Its Head - Literally",
-   "summary": "The Cube expands the world of Atomic Heart on a truly massive scale, introducing a reinvention of the extraction shooter that might just be genius.",
-   "link": "https://screenrant.com/the-cube-gaming-preview-2027/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-cube-2027-atomic-heart-1.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-20T19:30:17+00:00",
-   "category": "games",
-   "kind": "noticia",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "fb47265374b9",
-   "title": "‘The Witcher’ Officially Confirms Geralt of Rivia’s Return in New 2028 Release",
-   "summary": "Geralt of Rivia officially returns to The Witcher franchise in 2028 with one of the biggest new releases of all time. Read on for more details.",
-   "link": "https://collider.com/geralt-of-rivia-return-the-witcher-4-release-window-2028/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-witcher-geralt-of-rivia-henry-cavill.jpg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-20T19:30:11+00:00",
-   "category": "filmes",
-   "kind": "anuncio",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "cd30db5695d2",
-   "title": "David Tennant’s Unmade Doctor Who Story Was Reworked 20 Years Later Into A Hit Crime Series",
-   "summary": "A Doctor Who writer recently confirmed their critically acclaimed crime series was inspired by an unused script from David Tennant's Time Lord tenure.",
-   "link": "https://screenrant.com/doctor-who-bookish-christmas-special-inspiration/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/david-tennant-as-the-tenth-doctor-looking-confused-in-doctor-who.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-20T19:30:01+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "7cc6d3cf9f69",
-   "title": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
-   "summary": "Ask any Marvel fan going to see “Avengers: Doomsday” this weekend about their most exhilarating moviegoing experience, and you’ll find that the answer is almost a foregone conclusion. They’ll speak in the same cadence…",
-   "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055_0229ed.jpg",
-   "source": "Variety",
-   "source_url": "https://variety.com",
-   "published": "2026-12-20T19:23:22+00:00",
-   "category": "marvel",
-   "kind": "noticia",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "8b52a23ec383",
-   "title": "Harry Potter Season 1 Unveils First Look At Lucius Malfoy",
-   "summary": "Harry Potter season 1 brings iconic characters to life once again, and this time, fans get a first look at the iconic character Lucius Malfoy.",
-   "link": "https://screenrant.com/harry-potter-season-1-lucius-malfoy-johnny-flynn-first-look/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/04/lucius-malfoy-holding-an-orb-in-harry-potter-and-the-order-of-the-phoenix.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-20T19:19:55+00:00",
-   "category": "series",
-   "kind": "trailer",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "58f53ed17718",
-   "title": "10 Crunchyroll Anime Where Every Episode Earns a 10/10",
-   "summary": "Many of the best anime on Crunchyroll deserve absolutely perfect ratings.",
-   "link": "https://www.cbr.com/crunchyroll-anime-every-episode-perfect/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/screenshot-2026-03-07-at-10-32-43-senku-ishigami-from-dr-stone-jpg-webp-image-1200-x-675-pixels-1.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2026-12-20T19:15:11+00:00",
-   "category": "animes",
-   "kind": "noticia",
-   "first_seen": "2026-12-20T19:34:33.776438+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "c98b8e61ad95",
-   "title": "The 10 Most Disturbing Fantasy Books of All Time, Ranked",
-   "summary": "From Pilgrim to Between Two Fires, these are the most unsettling and disturbing fantasy books ever written.",
-   "link": "https://collider.com/most-disturbing-fantasy-books-ranked/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/pilgrim-a-medieval-horror-book-cover.jpg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-20T19:11:12+00:00",
-   "category": "filmes",
    "kind": "noticia",
    "first_seen": "2026-12-20T19:34:33.776438+00:00",
    "urgent": false,
