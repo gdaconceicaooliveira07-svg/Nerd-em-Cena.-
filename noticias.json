@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:58:38.802166+00:00",
+ "generated_at": "2026-12-22T08:52:34.576884+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -47,8 +47,8 @@
    "name": "TecMundo",
    "site": "https://www.tecmundo.com.br",
    "ok": true,
-   "count": 20,
-   "feed": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/tecmundo/?body=%7B%22layout%22:%22google-news%22%7D"
+   "count": 0,
+   "feed": "https://rss.tecmundo.com.br/feed"
   },
   {
    "name": "Variety",
@@ -144,6 +144,86 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "255e16a37234",
+   "title": "Doomsday Fans Break Down the Real Reason Doom’s Family Died And It Was His Fault",
+   "summary": "Image Courtesy of Marvel A fan on social media pointed out a scene from Avengers: Doomsday that showed that Doctor Doom was responsible for his family’s death and not Steve Rogers. In the movie, Doom blames Steve for…",
+   "link": "https://comicbook.com/movies/feature/doomsday-fans-break-down-the-real-reason-dooms-family-died-and-it-was-his-fault/",
+   "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Doctor-Doom-in-Avengers-Doomsday-2.jpg?w=1056",
+   "source": "ComicBook.com",
+   "source_url": "https://comicbook.com",
+   "published": "2026-12-22T08:29:00+00:00",
+   "category": "marvel",
+   "kind": "noticia",
+   "first_seen": "2026-12-22T08:52:34.576884+00:00",
+   "urgent": true,
+   "urgent_reason": "manchete com termo de última hora",
+   "sources_count": 1
+  },
+  {
+   "id": "4d1adf14de8e",
+   "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+   "summary": "Disney+ and Hulu have unveiled a first look at “The Koreans,” the Lee Byung-hun-led reworking of FX spy drama “The Americans,” as part of a sizzle reel offering early glimpses of seven Korean titles due in 2027. The…",
+   "link": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/The-Koreans.jpg",
+   "source": "Variety",
+   "source_url": "https://variety.com",
+   "published": "2026-12-22T08:18:29+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-22T08:52:34.576884+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "fbfc34a032cc",
+   "title": "Everything We Know About He Who Fights With Monsters Book 14",
+   "summary": "Shirtaloon's highly anticipated 14th installment of the He Who Fights With Monsters series is coming soon, and we're on the edge of our seats.",
+   "link": "https://screenrant.com/he-who-fights-with-monsters-book-14-everything-we-know/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/he-who-fights-with-monsters-7.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-22T08:00:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-22T08:52:34.576884+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "e4618bbb6189",
+   "title": "Netflix’s Best Psychological Thriller Highlights What Criminal Minds Was Missing",
+   "summary": "Built around failures, bias and persistent professional doubt, Netflix's unique crime thriller exposes the reality behind hits like Criminal Minds.",
+   "link": "https://screenrant.com/mindhunter-criminal-minds-profiling-realistic/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matthew-gray-gubler-s-spencer-reid-in-criminal-minds.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-22T08:00:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-22T08:52:34.576884+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "c312ccd63fc6",
+   "title": "Pokémon TCG Confirms New Mega Evolution Collection For March 2027",
+   "summary": "The Pokémon Trading Card Game has confirmed a new collection for Mega Evolution will arrive in March 2027, unveiling the products already.",
+   "link": "https://screenrant.com/pokemon-tcg-mega-evolutions-stacking-tins-march-2027/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/pokemon-tcg-new-mega-gengar-special-illustration-rare-card-mega-dream-ex-valuable.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-22T08:00:18+00:00",
+   "category": "games",
+   "kind": "anuncio",
+   "first_seen": "2026-12-22T08:52:34.576884+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "7eae832ccf8f",
    "title": "Square Enix's Greatest JRPG Is 100% Free With Xbox Game Pass",
@@ -478,7 +558,7 @@
    "first_seen": "2026-12-22T04:44:19.233551+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 3
+   "sources_count": 1
   },
   {
    "id": "8bddb9ffef17",
@@ -1390,7 +1470,7 @@
    "first_seen": "2026-12-22T02:46:27.676096+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 3
+   "sources_count": 1
   },
   {
    "id": "246306850f8b",
@@ -1406,7 +1486,7 @@
    "first_seen": "2026-12-22T02:46:27.676096+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 3
+   "sources_count": 1
   },
   {
    "id": "cb5cb29816b0",
@@ -4858,86 +4938,6 @@
    "source_url": "https://screenrant.com",
    "published": "2026-12-21T20:00:20+00:00",
    "category": "games",
-   "kind": "noticia",
-   "first_seen": "2026-12-21T20:38:42.326559+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "e469d0a75ab7",
-   "title": "Enter The Matrix Remastered Gets Surprise Release Thanks To Fans",
-   "summary": "A fan-made PC rebuild adds 4K visuals, smoother performance and upgraded live-action scenes to the 2003 game. Enter the Matrix Remastered is out now!",
-   "link": "https://screenrant.com/enter-the-matrix-remastered-unofficial-fan-release/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/03/matrix-reloaded-enter-the-matrix-niobe-jada-pinkett-smith.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-21T20:00:20+00:00",
-   "category": "games",
-   "kind": "noticia",
-   "first_seen": "2026-12-21T20:38:42.326559+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "1e822807cecb",
-   "title": "In Just 3 Days, ‘Avengers: Doomsday’ Officially Outgrosses 23 MCU Movies Domestically",
-   "summary": "Avengers: Doomsday has overtaken nearly two dozen MCU movies at the domestic box office in its blockbuster opening weekend. Find out more.",
-   "link": "https://collider.com/avengers-doomsday-overtakes-23-mcu-movies-box-office-opening-weekend/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-robert-downey-jr.jpg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-21T20:00:12+00:00",
-   "category": "marvel",
-   "kind": "noticia",
-   "first_seen": "2026-12-21T20:38:42.326559+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "9157e3bfda25",
-   "title": "Avengers: Doomsday Proves That Joe and Anthony Russo Brothers Are the Still Kings of Comic Book Movies",
-   "summary": "When Joe and Anthony Russo join forces with Marvel, global audiences turn out in droves.",
-   "link": "https://www.cbr.com/avengers-doomsday-proves-russo-brothers-are-kings-of-comic-book-movies/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doom-reaching-forward.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2026-12-21T20:00:12+00:00",
-   "category": "marvel",
-   "kind": "noticia",
-   "first_seen": "2026-12-21T20:38:42.326559+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "8968ad0204a2",
-   "title": "Sam Neill’s 3-Part Agatha Christie Thriller Is the Definitive British Murder Mystery",
-   "summary": "Sam Neill plays haunted General MacArthur in the BBC’s must-watch definitive Agatha Christie mystery, And Then There Were None.",
-   "link": "https://www.cbr.com/sam-neill-and-then-there-were-none-best-british-murder-mystery/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/sam-neill-as-general-john-macarthur-in-and-then-there-were-none.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2026-12-21T20:00:12+00:00",
-   "category": "geral",
-   "kind": "noticia",
-   "first_seen": "2026-12-21T20:38:42.326559+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "28b134e151e6",
-   "title": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall",
-   "summary": "Fox’s “Animation Domination” lineup of “Family Guy,” “Bob’s Burgers” and “American Dad,” which took the fall off, is back with new seasons starting Sunday, Feb. 21. Fox announced the return of all three shows as it…",
-   "link": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Bobs-Burgers-Family-Guy-American-Dad.jpg",
-   "source": "Variety",
-   "source_url": "https://variety.com",
-   "published": "2026-12-21T20:00:00+00:00",
-   "category": "geral",
    "kind": "noticia",
    "first_seen": "2026-12-21T20:38:42.326559+00:00",
    "urgent": false,
