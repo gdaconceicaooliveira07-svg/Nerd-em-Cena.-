@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:52:55.177067+00:00",
+ "generated_at": "2026-12-22T07:58:38.802166+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -144,6 +144,22 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "7eae832ccf8f",
+   "title": "Square Enix's Greatest JRPG Is 100% Free With Xbox Game Pass",
+   "summary": "One of the best JRPGs ever made, a Square Enix masterpiece, is 100% free to download and play on Xbox Game Pass, but you’d better move fast.",
+   "link": "https://screenrant.com/square-enix-final-fantasy-xbox-game-pass-free/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/square-enix-10-rated-rpg-xbox-game-pass.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-22T07:00:18+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-22T07:58:38.802166+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "d5c1b60a2d9a",
    "title": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
@@ -1742,7 +1758,7 @@
    "first_seen": "2026-12-22T01:55:25.449857+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "1e0cf908b321",
@@ -1886,7 +1902,7 @@
    "first_seen": "2026-12-22T01:55:25.449857+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "bffa86751e53",
@@ -4922,22 +4938,6 @@
    "source_url": "https://variety.com",
    "published": "2026-12-21T20:00:00+00:00",
    "category": "geral",
-   "kind": "noticia",
-   "first_seen": "2026-12-21T20:38:42.326559+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "1a7889eabff2",
-   "title": "Fox Sets New Season Winter Premiere Dates For ‘Family Guy’, Bob’s Burgers’, ‘American Dad!’",
-   "summary": "Fox has set winter premiere dates for new seasons of Family Guy, Bob’s Burgers and Amercan Dad!, all set to debut in February. Family Guy kicks off the new Sunday night Animation Domination lineup on Sunday, February 21…",
-   "link": "https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885/",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/American-Dad-family-guy-bobs-burgers.jpg",
-   "source": "Deadline",
-   "source_url": "https://deadline.com",
-   "published": "2026-12-21T20:00:00+00:00",
-   "category": "series",
    "kind": "noticia",
    "first_seen": "2026-12-21T20:38:42.326559+00:00",
    "urgent": false,
