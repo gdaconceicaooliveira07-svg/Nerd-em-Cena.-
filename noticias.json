@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:59:11.940042+00:00",
+ "generated_at": "2026-12-23T08:53:16.661068+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -144,6 +144,70 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "582d437660d7",
+   "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+   "summary": "Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series “Alliance” and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere. Govinda is the first…",
+   "link": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Govinda-Alliance.jpg",
+   "source": "Variety",
+   "source_url": "https://variety.com",
+   "published": "2026-12-23T08:16:59+00:00",
+   "category": "series",
+   "kind": "trailer",
+   "first_seen": "2026-12-23T08:53:16.661068+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "b517782e6639",
+   "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
+   "summary": "It can be easy to forget, but Eastwood managed to win the favor of Republicans and Democrats for decades. Then something changed.",
+   "link": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/",
+   "image": null,
+   "source": "The Hollywood Reporter",
+   "source_url": "https://www.hollywoodreporter.com",
+   "published": "2026-12-23T08:00:21+00:00",
+   "category": "geral",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T08:53:16.661068+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "2cd8f0d64101",
+   "title": "PlayStation Plus Extra Gamers Can Grab A 10/10 Single-Player Masterpiece Completely Free",
+   "summary": "There are a ton of free games available on PlayStation Plus for subscribers, but this single-player masterpiece is a must-play.",
+   "link": "https://screenrant.com/playstation-plus-masterpiece-single-player-game-free/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/playstation-plus-logo-ps-games.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T08:00:18+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T08:53:16.661068+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "d8dc57399cdf",
+   "title": "The BBC's 10/10 Time Travel Series Is So Good, Even Its Weakest Episode Beats Most Sci-Fi Shows",
+   "summary": "Even the worst episode of this iconic BBC sci-fi series managed to pioneer a daring stylistic shift that went on to produce future masterpieces.",
+   "link": "https://screenrant.com/doctor-who-modern-weakest-episode-still-good/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jenna-coleman-in-doctor-who.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T08:00:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T08:53:16.661068+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "b5d4561da0ca",
    "title": "HBO Max's 30-Episode Masterpiece Officially Returns In January & It's One Of Its Best Shows",
@@ -1166,7 +1230,7 @@
    "first_seen": "2026-12-23T03:43:34.651084+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "2bc3c9b33214",
@@ -1182,7 +1246,7 @@
    "first_seen": "2026-12-23T03:43:34.651084+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "3d5e9cd384f8",
@@ -4636,8 +4700,8 @@
    "category": "series",
    "kind": "anuncio",
    "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": true,
-   "urgent_reason": "manchete com termo de última hora",
+   "urgent": false,
+   "urgent_reason": null,
    "sources_count": 1
   },
   {
@@ -4875,70 +4939,6 @@
    "published": "2026-12-22T20:00:20+00:00",
    "category": "marvel",
    "kind": "anuncio",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "10bbf467f946",
-   "title": "Square Enix Is Officially Dropping A Free Upgrade For An 8/10 JRPG",
-   "summary": "Square Enix has officially announced that one of its best JRPGs of the year is getting a free update in January 2027 with a host of new upgrades.",
-   "link": "https://screenrant.com/square-enix-free-update-dragon-quest-monsters-withered-world/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/withered-world-landscape.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-22T20:00:20+00:00",
-   "category": "geral",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "a1e9672d8ba1",
-   "title": "The Rings Of Power Season 4 Will Continue The Show's Unbroken Streak Of Switching Main Characters",
-   "summary": "Each season of Prime Video's The Rings of Power has subtly shifted its main character, and the upcoming fourth run will be no exception.",
-   "link": "https://screenrant.com/the-rings-of-power-season-4-switching-main-characters-streak/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/pharazon-and-kemen-in-the-rings-of-power.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-22T20:00:20+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "34ea5f6a3bdc",
-   "title": "Scarlett Johansson’s Sci-Fi Blockbuster Is Officially Leaving Netflix This Weekend",
-   "summary": "Scarlett Johansson’s Jurassic World: Rebirth is leaving Netflix in just a few days. Read on for all the details.",
-   "link": "https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/scarlett-johansson.jpg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-22T20:00:13+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "1e060485869b",
-   "title": "Michael Connelly Officially Moves on From Bosch With New 2027 Novel",
-   "summary": "Bosch and The Lincoln Lawyer creator Michael Connelly has confirmed when his next crime thriller, Daybreak, will be released in 2027.",
-   "link": "https://collider.com/michael-connelly-next-book-daybreak-release-date-2027/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/titus-welliver-bosch.jpg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-22T20:00:13+00:00",
-   "category": "filmes",
-   "kind": "noticia",
    "first_seen": "2026-12-22T20:22:32.400589+00:00",
    "urgent": false,
    "urgent_reason": null,
