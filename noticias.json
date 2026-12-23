@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:52:23.242456+00:00",
+ "generated_at": "2026-12-23T07:59:11.940042+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -144,6 +144,86 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "b5d4561da0ca",
+   "title": "HBO Max's 30-Episode Masterpiece Officially Returns In January & It's One Of Its Best Shows",
+   "summary": "One of HBO Max's best TV shows is coming back with a new season in January 2027, and it is a masterpiece that could go on for many years.",
+   "link": "https://screenrant.com/the-pitt-hbo-max-season-3-january-return/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/hbo-max-logo.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T07:30:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T07:59:11.940042+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "d1f6d50808ec",
+   "title": "Netflix's 3-Part Spy Thriller Based On Agatha Christie's Bestseller Is A Perfect One-Night Binge",
+   "summary": "Agatha Christie’s Seven Dials delivers a murder mystery in a gripping spy thriller, making all three episodes on Netflix ideal for a one-night binge.",
+   "link": "https://screenrant.com/netflix-agatha-christie-seven-dials-spy-thriller-3-part-one-night-binge/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/mia-mckenna-bruce-in-agatha-christie-s-seven-dials.jpeg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T07:15:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T07:59:11.940042+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "920bf98cd690",
+   "title": "Apple TV's 36-Episode Masterpiece Is A Rare Spy Series That Gets Almost Everything Right",
+   "summary": "Apple TV's spy thriller series has become a hit for doing nearly everything right, dealing with fallible spies that feel grounded and tangible.",
+   "link": "https://screenrant.com/slow-horses-apple-tv-spy-series-accurate/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/harry-loyd-in-slow-horses.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T07:00:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T07:59:11.940042+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "daf3ad1c2092",
+   "title": "Netflix's 6-Episode Thriller Masterpiece Deserves Its Status As One Of 2026's Biggest Shows",
+   "summary": "One of Netflix's biggest 2026 TV releases was the limited series His & Hers, and the streamer can learn a lot from it as it enters 2027.",
+   "link": "https://screenrant.com/his-and-hers-netflix-thriller-2026-biggest-shows/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/priya-in-his-hers.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T07:00:18+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T07:59:11.940042+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "41bd9b1ca80f",
+   "title": "Steam's Free Squid Game Inspired Horror Is Blowing Up Right Now",
+   "summary": "Netflix’s Squid Game has inspired its fair share of video games over the years, including this chaotic multiplayer experience available for free on St",
+   "link": "https://screenrant.com/steam-free-squid-game-inspired-horror-topping-charts/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-pink-waves.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-23T07:00:18+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-23T07:59:11.940042+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "5576dcb8de10",
    "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
@@ -323,7 +403,7 @@
   {
    "id": "0dac18fd3f3b",
    "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-   "summary": "It was just a little over two years, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
+   "summary": "It was just a little over two years ago, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
    "link": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
    "image": "https://deadline.com/wp-content/uploads/2025/06/GettyImages-1197349373.jpg",
    "source": "Deadline",
@@ -414,7 +494,7 @@
    "first_seen": "2026-12-23T05:43:17.799065+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "d7256275eafe",
@@ -1310,7 +1390,7 @@
    "first_seen": "2026-12-23T02:43:29.775563+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "7998d4576530",
@@ -1500,9 +1580,9 @@
    "category": "filmes",
    "kind": "noticia",
    "first_seen": "2026-12-23T02:43:29.775563+00:00",
-   "urgent": true,
-   "urgent_reason": "coberta por 3 fontes",
-   "sources_count": 3
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
   },
   {
    "id": "1caeb07a4f8a",
@@ -1566,7 +1646,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "74cbe3bc0c71",
@@ -1582,7 +1662,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "442683dd5e3e",
@@ -1598,7 +1678,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "6aea0ada9c12",
@@ -1630,7 +1710,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "74fc97198236",
@@ -1646,7 +1726,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "dec979d3e4c4",
@@ -1662,7 +1742,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 3
+   "sources_count": 1
   },
   {
    "id": "fd7e7c20a816",
@@ -1678,7 +1758,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": true,
    "urgent_reason": "manchete com termo de última hora",
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "4b61e8c5da29",
@@ -1790,7 +1870,7 @@
    "first_seen": "2026-12-23T01:54:27.134938+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "d457be9e2ede",
@@ -4858,86 +4938,6 @@
    "source_url": "https://collider.com",
    "published": "2026-12-22T20:00:13+00:00",
    "category": "filmes",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "b7f87c032996",
-   "title": "10 Greatest Pokémon Ash Ketchum Ever Called His Own",
-   "summary": "Ash has had many powerful Pokémon in his party, including Charizard and Pikachu.",
-   "link": "https://www.cbr.com/ash-ketchum-best-pokemon-in-the-anime-list/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/ash-with-pikachu-charizard-and-lucario.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2026-12-22T20:00:12+00:00",
-   "category": "games",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "d8aea1a3d5fb",
-   "title": "Robert Downey Jr.'s 141-Minute Sci-Fi Action Is a Streaming Hit 3 Days After Sequel's Debut",
-   "summary": "One of Robert Downey Jr.'s most underrated films is making a comeback on streaming just days after its new sequel.",
-   "link": "https://www.cbr.com/avengers-age-of-ultron-sci-fi-streaming-success-starz-december-2026/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/tony-stark-in-a-dark-suit-and-glasses-leaning-on-a-rail-in-avengers-tower-from-avengers-age-of-ultron.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2026-12-22T20:00:12+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "10be4f913118",
-   "title": "Reacher's Season 5 Reset Revives the Winning Format That Made Alan Ritchson's Show a Masterpiece",
-   "summary": "Reacher Season 5 adapts Make Me, in which Reacher visits a secretive town reminiscent of Margrave.",
-   "link": "https://www.cbr.com/reacher-season-5-small-town-setting/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/alan-ritchson-as-jack-reacher-reading-the-jack-reacher-book-in-prime-video-s-reacher.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2026-12-22T20:00:12+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "8012379b4f57",
-   "title": "I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
-   "summary": "SPOILER ALERT: This story contains spoilers for “Avengers: Doomsday,” now playing in theaters. There are 38 movies, plus a dozen or so TV shows, that lead up to “Avengers: Doomsday.” But what if you ignored all that and…",
-   "link": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD049_ffdf44.jpg",
-   "source": "Variety",
-   "source_url": "https://variety.com",
-   "published": "2026-12-22T20:00:00+00:00",
-   "category": "marvel",
-   "kind": "noticia",
-   "first_seen": "2026-12-22T20:22:32.400589+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "cc9ba370fe53",
-   "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
-   "summary": "Baywatch, Fox’s anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following the game and The OT…",
-   "link": "https://deadline.com/2026/12/baywatch-early-premiere-fox-nfl-doubleheader-1237256752/",
-   "image": "https://deadline.com/wp-content/uploads/2026/10/Baywatch.jpg",
-   "source": "Deadline",
-   "source_url": "https://deadline.com",
-   "published": "2026-12-22T20:00:00+00:00",
-   "category": "games",
    "kind": "noticia",
    "first_seen": "2026-12-22T20:22:32.400589+00:00",
    "urgent": false,
