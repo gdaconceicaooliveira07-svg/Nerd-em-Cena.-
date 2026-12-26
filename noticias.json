@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:15:10.963102+00:00",
+ "generated_at": "2026-12-26T09:55:11.333472+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -144,6 +144,38 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "6789e46fcced",
+   "title": "The Best Post-Apocalyptic TV Show of the 2020s Is Still Underrated, Even With a 98% RT Score",
+   "summary": "Remember when every television network seemed to have its own show about the end of the world? Zombies, deadly viruses, abandoned cities. Oddly enough, audiences just can’t get enough of watching civilization fall…",
+   "link": "https://comicbook.com/tv-shows/feature/the-best-post-apocalyptic-tv-show-of-the-2020s-is-still-underrated-even-with-a-98-rt-score-2/",
+   "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/station-11-astronaut.jpg?w=1056",
+   "source": "ComicBook.com",
+   "source_url": "https://comicbook.com",
+   "published": "2026-12-26T09:50:00+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-26T09:55:11.333472+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "32a59db40771",
+   "title": "‘Abbott Elementary’ Season 6 Officially Returns This January",
+   "summary": "Abbott Elementary Season 6 is going back to school in the New Year. Read on for more.",
+   "link": "https://collider.com/abbott-elementary-season-6-return-january-2027/",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/quinta-brunson-sheryl-lee-ralph-janelle-james-tyler-james-williams-lisa-ann-walter-and-chris-perfetti-in-abbott-elementary.jpg",
+   "source": "Collider",
+   "source_url": "https://collider.com",
+   "published": "2026-12-26T09:30:12+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-26T09:55:11.333472+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "7f1c7cb0d046",
    "title": "The Dune: Part Three Cast’s Best Roles (And Where to Watch Them)",
@@ -3276,8 +3308,8 @@
    "category": "geral",
    "kind": "noticia",
    "first_seen": "2026-12-25T21:53:16.540888+00:00",
-   "urgent": true,
-   "urgent_reason": "manchete com termo de última hora",
+   "urgent": false,
+   "urgent_reason": null,
    "sources_count": 1
   },
   {
@@ -3404,8 +3436,8 @@
    "category": "geral",
    "kind": "noticia",
    "first_seen": "2026-12-25T21:53:16.540888+00:00",
-   "urgent": true,
-   "urgent_reason": "manchete com termo de última hora",
+   "urgent": false,
+   "urgent_reason": null,
    "sources_count": 1
   },
   {
@@ -4906,38 +4938,6 @@
    "source_url": "https://br.ign.com",
    "published": "2026-12-25T18:03:20+00:00",
    "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-25T18:13:36.399316+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "2abc43794489",
-   "title": "7 High Fantasy Series Without A Single Bad Book",
-   "summary": "From Lord of the Rings to The Broken Earth, these seven high fantasy series are among the best ever written - and they don't have a single bad book.",
-   "link": "https://screenrant.com/high-fantasy-series-no-bad-books/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/ian-mckellen-s-gandalf-smokes-a-pipe-in-lord-of-the-rings-return-of-the-king.jpeg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2026-12-25T18:03:18+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-25T18:13:36.399316+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "c8685149366c",
-   "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
-   "summary": "Donald Trump was questioned about his favorite Christmas movie, and — surprise! — it’s the one in which he makes a cameo. On a phone call with a United States service member on Christmas Eve, Trump first said his…",
-   "link": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/2311439353.jpg",
-   "source": "Variety",
-   "source_url": "https://variety.com",
-   "published": "2026-12-25T18:02:34+00:00",
-   "category": "filmes",
    "kind": "noticia",
    "first_seen": "2026-12-25T18:13:36.399316+00:00",
    "urgent": false,
