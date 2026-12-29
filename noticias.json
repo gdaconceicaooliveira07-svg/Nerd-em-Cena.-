@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:21:22.561204+00:00",
+ "generated_at": "2026-12-29T07:54:51.079347+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -47,8 +47,8 @@
    "name": "TecMundo",
    "site": "https://www.tecmundo.com.br",
    "ok": true,
-   "count": 5,
-   "feed": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/tecmundo/?body=%7B%22layout%22:%22google-news%22%7D"
+   "count": 0,
+   "feed": "https://rss.tecmundo.com.br/feed"
   },
   {
    "name": "Variety",
@@ -144,6 +144,70 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "45345ee7a2a6",
+   "title": "Pokémon TCG Wonderful Waters Collection Releases January 2027",
+   "summary": "While the latest set is making less waves in Pokémon TCG than expected, there's another new release coming very soon just around the corner.",
+   "link": "https://screenrant.com/pokemon-tcg-wonderful-waters-mini-tin-set/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/pokemon-wonderful-waters-new-starter-designs.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-29T07:30:21+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-29T07:54:51.079347+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "bda0491d3cdb",
+   "title": "The Legend Of Zelda Producer Teases “Untapped Potential” For Series On Switch 2",
+   "summary": "The legendary long-time producer of The Legend Of Zelda had a lot to say about the future of the series on Switch 2, as well as its past on the N64.",
+   "link": "https://screenrant.com/legend-of-zelda-untapped-potential-switch-2/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/twilight-sword-monster-book-trailer-0-59-screenshot.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-29T07:00:21+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-29T07:54:51.079347+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "6c48cde4569a",
+   "title": "Steam Adds 11 New Free Games You Can Play Free Right Now (December 29)",
+   "summary": "Forget sales; here are some of the most intriguing free Steam games that have quietly made their debut in December 2026.",
+   "link": "https://screenrant.com/steam-11-free-games-december-29-2026/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/steam-2-free-games-july-2026-limited-time.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-29T06:30:21+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2026-12-29T07:54:51.079347+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "266c48bef50d",
+   "title": "Patrick Stewart Deserves Credit For Saving Star Trek: The Next Generation After 1 Season",
+   "summary": "Back in 1988, the greatest Star Trek series of the modern era needed Patrick Stewart to save it from oblivion following a crisis in the TV industry.",
+   "link": "https://screenrant.com/star-trek-tng-cancelation-saved-by-patrick-stewart-season-2/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/patrick-stewart-as-jean-luc-picard-in-star-trek-the-next-generation.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2026-12-29T06:30:21+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2026-12-29T07:54:51.079347+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "20f4b330980f",
    "title": "Xbox Adds 2 New Free Games You Don't Need Game Pass For",
@@ -462,7 +526,7 @@
    "first_seen": "2026-12-29T04:56:48.908859+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "7e349f1a569e",
@@ -1150,7 +1214,7 @@
    "first_seen": "2026-12-29T02:55:08.591435+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "61850c0b2ab3",
@@ -1470,7 +1534,7 @@
    "first_seen": "2026-12-29T02:55:08.591435+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "6fb29fd9a880",
@@ -1550,7 +1614,7 @@
    "first_seen": "2026-12-29T02:55:08.591435+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "8fefc1fe8a98",
@@ -4873,70 +4937,6 @@
    "source": "The Hollywood Reporter",
    "source_url": "https://www.hollywoodreporter.com",
    "published": "2026-12-28T18:52:11+00:00",
-   "category": "geral",
-   "kind": "noticia",
-   "first_seen": "2026-12-28T19:42:38.925302+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "8c69ddc50956",
-   "title": "Amy Poehler’s ‘Parks and Rec’ Replacement Officially Lands Season 2",
-   "summary": "Peacock decides the fate of Amy Poehler and Hugh Laurie’s comedy Dig after the series amassed 709 million minutes watched since its debut.",
-   "link": "https://collider.com/dig-season-2-renewed-peacock/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/dig-amy-poehler-peacock-1.jpeg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2026-12-28T18:52:02+00:00",
-   "category": "series",
-   "kind": "noticia",
-   "first_seen": "2026-12-28T19:42:38.925302+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "cfa8a5ba9b0f",
-   "title": "Atualização da Política de Privacidade do PlayStation permite que a Sony desenvolva e treine IA com informações pessoais dos usuários",
-   "summary": "Mais uma mudança antes do fim do ano A PlayStation acaba de notificar os usuários sobre uma atualização em sua política de privacidade que permite à Sony utilizar suas informações pessoais para o \"desenvolvimento e…",
-   "link": "https://br.ign.com/playstation-5-2/158853/atualizacao-da-politica-de-privacidade-do-playstation-permite-que-a-sony-desenvolva-e-treine-ia-com",
-   "image": "https://sm.ign.com/ign_br/news/p/playstatio/playstation-privacy-policy-update-allows-sony-to-develop-and_q6x7.jpg",
-   "source": "IGN Brasil",
-   "source_url": "https://br.ign.com",
-   "published": "2026-12-28T18:51:25+00:00",
-   "category": "games",
-   "kind": "noticia",
-   "first_seen": "2026-12-28T19:42:38.925302+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "928958eafe0d",
-   "title": "PS5 Digital Console 30th Anniversary Limited Edition",
-   "summary": "",
-   "link": "https://br.ign.com/gallery/157438/ps5-digital-console-30th-anniversary-limited-edition",
-   "image": "https://sm.ign.com/ign_br/gallery/p/ps5-digita/ps5-digital-console-30th-anniversary-limited-edition_pz5e.jpg",
-   "source": "IGN Brasil",
-   "source_url": "https://br.ign.com",
-   "published": "2026-12-28T18:51:25+00:00",
-   "category": "games",
-   "kind": "noticia",
-   "first_seen": "2026-12-28T19:42:38.925302+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "a025402cb870",
-   "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-   "summary": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by Mariah Carey’s inescapable “All I…",
-   "link": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
-   "image": "https://variety.com/wp-content/uploads/2020/11/AP_877479951133-e1798483623703.jpg",
-   "source": "Variety",
-   "source_url": "https://variety.com",
-   "published": "2026-12-28T18:50:12+00:00",
    "category": "geral",
    "kind": "noticia",
    "first_seen": "2026-12-28T19:42:38.925302+00:00",
