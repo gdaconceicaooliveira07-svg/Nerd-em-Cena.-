@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:22:39.925687+00:00",
+ "generated_at": "2027-01-02T06:16:25.446926+00:00",
  "sources": [
   {
    "name": "Jovem Nerd",
@@ -47,8 +47,8 @@
    "name": "TecMundo",
    "site": "https://www.tecmundo.com.br",
    "ok": true,
-   "count": 18,
-   "feed": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/tecmundo/?body=%7B%22layout%22:%22google-news%22%7D"
+   "count": 0,
+   "feed": "https://rss.tecmundo.com.br/feed"
   },
   {
    "name": "Variety",
@@ -144,6 +144,70 @@
  ],
  "estreias": [],
  "items": [
+  {
+   "id": "36a9289a76e8",
+   "title": "Netflix's 8-Episode Hard Sci-Fi Series Is One Of Its Best",
+   "summary": "3 Body Problem has some issues, as did David Benioff and D.B. Weiss' previous show, but if you like hard sci-fi, you'll probably enjoy it.",
+   "link": "https://screenrant.com/3-body-problem-netflix-hard-sci-fi-series/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/3-body-problem_7vu9i1-14e5289365949a16b268082e4a2f2fbc.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2027-01-02T06:15:20+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2027-01-02T06:16:25.446926+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "b6d314bb2aec",
+   "title": "11 Years Later, HBO's Returning Psychological Thriller Must Fix Its Greatest Mistake",
+   "summary": "HBO's bold casting and fresh setting promise intrigue, but the cop show franchise must confront a decade-long pattern of unsatisfying season endings.",
+   "link": "https://screenrant.com/true-detective-season-5-need-proper-ending/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/rachel-mcadams-and-colin-farrell-in-true-detective-season-2.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2027-01-02T06:01:20+00:00",
+   "category": "series",
+   "kind": "noticia",
+   "first_seen": "2027-01-02T06:16:25.446926+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "0424693e2ae3",
+   "title": "A 1996 PlayStation 1 Masterpiece Officially Returns February 2027",
+   "summary": "Tomb Raider: Legacy of Atlantis remakes the 1996 adventure with modern visuals, gameplay, and puzzles.",
+   "link": "https://screenrant.com/1996-playstation-ps1-masterpiece-remake-tomb-raider/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/playstation-1-rpgs-everyone-loved-1990s-midgar.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2027-01-02T06:00:20+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2027-01-02T06:16:25.446926+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
+  {
+   "id": "72383279879f",
+   "title": "Steam Gamers Can Grab A Free Cozy Sim Until January 4",
+   "summary": "Steam gamers have until January 4 to take advantage of a limited offer, and it's a perfect game to unwind with after a hectic holiday season.",
+   "link": "https://screenrant.com/steam-free-cozy-train-game-january-2027/",
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steam-logo-on-generic-blue-and-pink-background.jpg",
+   "source": "Screen Rant",
+   "source_url": "https://screenrant.com",
+   "published": "2027-01-02T05:30:20+00:00",
+   "category": "games",
+   "kind": "noticia",
+   "first_seen": "2027-01-02T06:16:25.446926+00:00",
+   "urgent": false,
+   "urgent_reason": null,
+   "sources_count": 1
+  },
   {
    "id": "e38765ae4216",
    "title": "HBO Max's Near-Perfect 91-Minute Western Noir Thriller Is a Streaming Must-Watch",
@@ -1806,7 +1870,7 @@
    "first_seen": "2027-01-02T01:50:26.193760+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "693fe9661ab2",
@@ -2126,7 +2190,7 @@
    "first_seen": "2027-01-01T23:51:26.316597+00:00",
    "urgent": false,
    "urgent_reason": null,
-   "sources_count": 2
+   "sources_count": 1
   },
   {
    "id": "7075124eea2b",
@@ -4796,8 +4860,8 @@
    "category": "geral",
    "kind": "noticia",
    "first_seen": "2027-01-01T18:10:48.205652+00:00",
-   "urgent": true,
-   "urgent_reason": "manchete com termo de última hora",
+   "urgent": false,
+   "urgent_reason": null,
    "sources_count": 1
   },
   {
@@ -4875,70 +4939,6 @@
    "published": "2027-01-01T17:16:27+00:00",
    "category": "series",
    "kind": "noticia",
-   "first_seen": "2027-01-01T17:21:39.595240+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "028912447652",
-   "title": "10 Greatest Magic Battle Anime of All Time, Ranked",
-   "summary": "Anime like Demon Slayer are better because of their magical battles.",
-   "link": "https://www.cbr.com/greatest-magic-battle-anime-of-all-time-ranked-list/",
-   "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/will-serfort-fights-against-fire-magic-in-wistoria-wand-and-sword.jpg",
-   "source": "CBR",
-   "source_url": "https://www.cbr.com",
-   "published": "2027-01-01T17:16:19+00:00",
-   "category": "animes",
-   "kind": "noticia",
-   "first_seen": "2027-01-01T17:21:39.595240+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "0d8b43b6552b",
-   "title": "Guillermo Del Toro’s New Version Of 208-Year-Old Gothic Horror Adaptation Unveiled",
-   "summary": "A new trailer has been released for Guillermo Del Toro’s latest Gothic horror creation, unveiling a new version of the centuries old tale.",
-   "link": "https://screenrant.com/guillermo-del-toro-frankenstein-reborn-cut-netflix-trailer/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/guillermo-del-toro-smiling-at-the-opening-of-the-lucas-museum-of-narrative-art-in-exposition-park.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2027-01-01T17:09:49+00:00",
-   "category": "geral",
-   "kind": "noticia",
-   "first_seen": "2027-01-01T17:21:39.595240+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "a2ae33c32392",
-   "title": "8 '90s Action Movies That Are Perfect From Start to Finish",
-   "summary": "Great '90s action movies like GoldenEye and The Matrix are genuinely perfect from start to finish.",
-   "link": "https://collider.com/90s-action-movies-perfect-start-to-finish/",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/goldeneye.jpeg",
-   "source": "Collider",
-   "source_url": "https://collider.com",
-   "published": "2027-01-01T17:06:20+00:00",
-   "category": "filmes",
-   "kind": "noticia",
-   "first_seen": "2027-01-01T17:21:39.595240+00:00",
-   "urgent": false,
-   "urgent_reason": null,
-   "sources_count": 1
-  },
-  {
-   "id": "83ed684cf876",
-   "title": "Neve Campbell’s Scream 8 Filming Start Month Reportedly Confirmed",
-   "summary": "Neve Campbell's return as Sidney Prescott in Scream 8 is quickly gaining steam as a new report seems to confirm the sequel's filming start month.",
-   "link": "https://screenrant.com/scream-8-filming-start-month-confirmed-report/",
-   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/01/sidney-scared-in-scream-7.jpg",
-   "source": "Screen Rant",
-   "source_url": "https://screenrant.com",
-   "published": "2027-01-01T17:05:21+00:00",
-   "category": "games",
-   "kind": "rumor",
    "first_seen": "2027-01-01T17:21:39.595240+00:00",
    "urgent": false,
    "urgent_reason": null,
